@@ -21,7 +21,7 @@
         },
         "evidence_match": true,
         "http_status": 200,
-        "latency_ms": 49.6,
+        "latency_ms": 708.58,
         "task_success": true,
         "error": null
     },
@@ -47,7 +47,7 @@
         },
         "evidence_match": true,
         "http_status": 200,
-        "latency_ms": 25.17,
+        "latency_ms": 73.45,
         "task_success": true,
         "error": null
     },
@@ -73,7 +73,7 @@
         },
         "evidence_match": true,
         "http_status": 200,
-        "latency_ms": 33.9,
+        "latency_ms": 284.63,
         "task_success": true,
         "error": null
     },
@@ -99,7 +99,7 @@
         },
         "evidence_match": true,
         "http_status": 200,
-        "latency_ms": 30.83,
+        "latency_ms": 52.96,
         "task_success": true,
         "error": null
     },
@@ -125,7 +125,7 @@
         },
         "evidence_match": true,
         "http_status": 200,
-        "latency_ms": 32.7,
+        "latency_ms": 46.59,
         "task_success": true,
         "error": null
     },
@@ -151,7 +151,7 @@
         },
         "evidence_match": true,
         "http_status": 200,
-        "latency_ms": 28.85,
+        "latency_ms": 50.63,
         "task_success": true,
         "error": null
     },
@@ -171,7 +171,7 @@
         "actual_evidence": null,
         "evidence_match": null,
         "http_status": 200,
-        "latency_ms": 41.33,
+        "latency_ms": 67.4,
         "task_success": true,
         "error": null
     },
@@ -191,7 +191,7 @@
         "actual_evidence": null,
         "evidence_match": null,
         "http_status": 200,
-        "latency_ms": 13.98,
+        "latency_ms": 57.01,
         "task_success": true,
         "error": null
     },
@@ -211,7 +211,7 @@
         "actual_evidence": null,
         "evidence_match": null,
         "http_status": 200,
-        "latency_ms": 14.01,
+        "latency_ms": 47.68,
         "task_success": true,
         "error": null
     },
@@ -231,7 +231,7 @@
         "actual_evidence": null,
         "evidence_match": null,
         "http_status": 200,
-        "latency_ms": 22.02,
+        "latency_ms": 40.11,
         "task_success": true,
         "error": null
     },
@@ -251,7 +251,7 @@
         "actual_evidence": null,
         "evidence_match": null,
         "http_status": 200,
-        "latency_ms": 18.21,
+        "latency_ms": 39.57,
         "task_success": true,
         "error": null
     },
@@ -271,7 +271,7 @@
         "actual_evidence": null,
         "evidence_match": null,
         "http_status": 200,
-        "latency_ms": 29.44,
+        "latency_ms": 30.16,
         "task_success": true,
         "error": null
     }

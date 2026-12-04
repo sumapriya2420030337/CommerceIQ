@@ -393,7 +393,7 @@ python -m pytest day16 -v
 
 ### Verified Test Results
 
-**38 tests passed, 0 failed.**
+**34 tests passed, 0 failed.**
 
 The test coverage includes:
 
@@ -431,7 +431,7 @@ The dataset includes:
 | Task Completion Rate | 100% |
 | Evidence Match Rate | 100% |
 | Order Lookup Success Rate | 100% |
-| Average Latency | 28.34 ms |
+| Average Latency | 124.90 ms |
 
 The evidence-match calculation covers the six return/refund cases for which policy evidence is expected. Order-status and unsupported queries are not required to return policy evidence.
 
@@ -514,6 +514,18 @@ The following are important boundaries of the current implementation:
 ---
 
 ## Screenshots
+
+### Customer Support Dashboard
+![CommerceIQ Dashboard](docs/screenshots/dashboard.png)
+
+### Docker Compose Services
+![Docker Services](docs/screenshots/docker-services.png)
+
+### Automated Test Results
+![Test Results](docs/screenshots/test-results.png)
+
+### Evaluation Results
+![Evaluation Results](docs/screenshots/evaluation.png)
 
 Project screenshots will be maintained in `docs/screenshots/`.
 

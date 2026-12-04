@@ -1,103 +1,87 @@
+
 # CommerceIQ API Design
 
-Base URL:
-http://localhost:8080/api/v1
+This document describes the currently implemented API endpoints.
 
-## 1. Order Management
+## 1. Java Core Backend
 
-### Get Order
+**Base URL:** `http://localhost:8080`
 
-Method: GET
+### Chat API
 
-Endpoint:
-/orders/{order_id}
+- Method: POST
+- Endpoint: `/api/chat`
+- Purpose: Receive a customer query and coordinate processing through the Python service.
 
-Purpose:
-Retrieve order details.
+Example request:
 
-### Get Customer Orders
+```json
+{
+  "message": "Can I return order A1042?"
+}
+```
 
-Method: GET
+## 2. Python AI and Order Service
 
-Endpoint:
-/customers/{customer_id}/orders
+**Base URL:** `http://localhost:8000`
 
-Purpose:
-Retrieve all orders belonging to a customer.
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | `/health` | Check service health |
+| POST | `/ai/query` | Process a customer-support query |
+| GET | `/orders/{order_id}` | Retrieve simulated order details |
+| POST | `/llm/validate` | Validate structured model output |
+| POST | `/tools/notify` | Execute an idempotent notification operation |
 
-## 2. Customer Support
+### Idempotency
 
-### Create Support Query
+The notification endpoint uses the `Idempotency-Key` request header to prevent duplicate execution for the same key.
 
-Method: POST
+## 3. Separate Refund Management API
 
-Endpoint:
-/support/queries
+**Base URL:** `http://127.0.0.1:8001`
 
-Purpose:
-Submit a customer support question.
+The Day 10 refund API runs independently and is not included in the main four-service Docker Compose deployment.
 
-## 3. AI Service
+| Method | Endpoint | Purpose |
+|---|---|---|
+| POST | `/refund-proposals` | Create a refund proposal |
+| POST | `/refund-proposals/{proposal_id}/approve` | Approve a proposal |
+| POST | `/refund-proposals/{proposal_id}/reject` | Reject a proposal |
+| POST | `/refund-proposals/{proposal_id}/execute` | Execute a simulated refund |
+| GET | `/audit-logs` | Retrieve audit records |
 
-Base URL:
-http://localhost:8000/api/v1
+Approval, rejection and execution operations use the demonstration `X-User-Role: admin` header.
 
-### Classify Query
+This header is not a secure authentication mechanism.
 
-Method: POST
+## 4. Security Considerations
 
-Endpoint:
-/ai/classify
+- Validate incoming request data.
+- Validate order identifiers.
+- Apply deterministic refund eligibility checks.
+- Separate proposal creation from refund execution.
+- Require approval before simulated execution.
+- Restrict sensitive operations to the demonstration admin role.
+- Record simulated refund operations in audit logs.
+- Avoid exposing API keys and sensitive data in application logs.
 
-Purpose:
-Classify customer messages.
+## 5. API Limitations
 
-### Generate Answer
+- The active chat flow uses deterministic intent routing.
+- The AI query endpoint is not currently connected to a live LLM or active RAG pipeline.
+- The refund API is separate from the Java chat API.
+- The current APIs use simulated data and do not perform real financial transactions.
+- JWT authentication and production-grade authorization are not implemented.
 
-Method: POST
+## 6. Future API Improvements
 
-Endpoint:
-/ai/answer
+Potential future endpoints include:
 
-Purpose:
-Generate an AI-assisted response.
+- Customer order history.
+- Persistent refund proposal retrieval.
+- Integrated refund approval from the frontend.
+- Verified authentication and role-based authorization.
+- Live LLM and RAG-based support responses.
 
-## 4. Refund Management
-
-### Create Refund Proposal
-
-Method: POST
-
-Endpoint:
-/refunds/proposals
-
-Purpose:
-Create a refund proposal after eligibility checks.
-
-### Get Refund Proposal
-
-Method: GET
-
-Endpoint:
-/refunds/{refund_id}
-
-Purpose:
-Retrieve proposal details.
-
-### Update Approval
-
-Method: PATCH
-
-Endpoint:
-/refunds/{refund_id}/approval
-
-Purpose:
-Approve or reject a refund proposal.
-
-## Security
-
-- Validate incoming requests.
-- Authenticate users.
-- Enforce authorization.
-- Validate order ownership.
-- Never execute refunds without approval.
+These are proposed improvements, not currently implemented endpoints.

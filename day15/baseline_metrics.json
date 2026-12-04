@@ -4,7 +4,7 @@
     "task_completion_rate": 100.0,
     "evidence_match_rate": 100.0,
     "order_lookup_success_rate": 100.0,
-    "average_latency_ms": 28.34,
+    "average_latency_ms": 124.9,
     "successful_tasks": 12,
     "evidence_tests": 6,
     "matching_evidence": 6,
