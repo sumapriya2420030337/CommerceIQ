@@ -1,0 +1,35 @@
+{
+    "8dc1f641": {
+        "conversation_id": "8dc1f641",
+        "history": [
+            {
+                "role": "user",
+                "content": "Where is my order?"
+            },
+            {
+                "role": "assistant",
+                "content": "Please provide your order ID."
+            },
+            {
+                "role": "user",
+                "content": "A1042"
+            },
+            {
+                "role": "assistant",
+                "content": "Your order A1042 containing Wireless Mouse is currently Shipped."
+            }
+        ],
+        "state": {
+            "intent": "order_status",
+            "order_id": "A1042",
+            "awaiting_order_id": false,
+            "tool_result": {
+                "order_id": "A1042",
+                "product": "Wireless Mouse",
+                "status": "Shipped",
+                "courier": "BlueDart",
+                "tracking_id": "BD12345"
+            }
+        }
+    }
+}

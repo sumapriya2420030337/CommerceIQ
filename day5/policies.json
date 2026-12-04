@@ -1,0 +1,28 @@
+
+[
+  {
+    "policy_id": "P001",
+    "title": "Return Window",
+    "policy_text": "Customers can return eligible products within 7 days of delivery."
+  },
+  {
+    "policy_id": "P002",
+    "title": "Refund Processing",
+    "policy_text": "Refunds are processed within 5 to 7 business days after the refund is approved."
+  },
+  {
+    "policy_id": "P003",
+    "title": "Electronic Product Returns",
+    "policy_text": "Electronic products must be returned with their original packaging and all included accessories."
+  },
+  {
+    "policy_id": "P004",
+    "title": "Order Tracking",
+    "policy_text": "Customers can track shipped orders using the tracking information available in their account."
+  },
+  {
+    "policy_id": "P005",
+    "title": "Damaged Products",
+    "policy_text": "Customers may request a return or replacement for damaged products after verification."
+  }
+]

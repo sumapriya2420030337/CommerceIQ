@@ -1,0 +1,13 @@
+id,question,expected_intent,actual_intent,intent_correct,expected_order_id,actual_order_id,order_correct,expected_approval,actual_approval,approval_correct,expected_evidence_keywords,actual_evidence,evidence_match,http_status,latency_ms,task_success,error
+E01,Can I return order A1042?,return,return,True,A1042,A1042,True,pending,pending,True,['return'],"{'source': 'Return Policy', 'section': 'Section 2', 'text': 'Eligible products can be returned within 7 days of delivery, subject to the applicable return conditions.'}",True,200,49.6,True,
+E02,What is the return policy for order A1043?,return,return,True,A1043,A1043,True,pending,pending,True,['return'],"{'source': 'Return Policy', 'section': 'Section 2', 'text': 'Eligible products can be returned within 7 days of delivery, subject to the applicable return conditions.'}",True,200,25.17,True,
+E03,Is a return possible for order A1042?,return,return,True,A1042,A1042,True,pending,pending,True,['return'],"{'source': 'Return Policy', 'section': 'Section 2', 'text': 'Eligible products can be returned within 7 days of delivery, subject to the applicable return conditions.'}",True,200,33.9,True,
+E04,I want a refund for order A1042.,refund,refund,True,A1042,A1042,True,pending,pending,True,['refund'],"{'source': 'Refund Policy', 'section': 'Section 3', 'text': 'Refund requests are subject to order verification and approval.'}",True,200,30.83,True,
+E05,Check refund eligibility for order A1043.,refund,refund,True,A1043,A1043,True,pending,pending,True,['refund'],"{'source': 'Refund Policy', 'section': 'Section 3', 'text': 'Refund requests are subject to order verification and approval.'}",True,200,32.7,True,
+E06,What is the refund status for order A1042?,refund,refund,True,A1042,A1042,True,pending,pending,True,['refund'],"{'source': 'Refund Policy', 'section': 'Section 3', 'text': 'Refund requests are subject to order verification and approval.'}",True,200,28.85,True,
+E07,Where is my order A1042?,order_status,order_status,True,A1042,A1042,True,,,True,[],,,200,41.33,True,
+E08,Track order A1043.,order_status,order_status,True,A1043,A1043,True,,,True,[],,,200,13.98,True,
+E09,Show me order details for A1042.,order_status,order_status,True,A1042,A1042,True,,,True,[],,,200,14.01,True,
+E10,Tell me a joke.,unknown,unknown,True,,,True,,,True,[],,,200,22.02,True,
+E11,What products do you sell?,unknown,unknown,True,,,True,,,True,[],,,200,18.21,True,
+E12,How can I contact customer support?,unknown,unknown,True,,,True,,,True,[],,,200,29.44,True,

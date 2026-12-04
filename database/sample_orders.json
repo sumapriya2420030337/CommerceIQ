@@ -1,0 +1,26 @@
+[
+  {
+    "order_id": "A1042",
+    "customer_id": "C101",
+    "product": "Wireless Headphones",
+    "amount": 2500,
+    "order_date": "2026-11-20",
+    "delivery_status": "delivered"
+  },
+  {
+    "order_id": "A1043",
+    "customer_id": "C102",
+    "product": "Smart Watch",
+    "amount": 4500,
+    "order_date": "2026-11-22",
+    "delivery_status": "shipped"
+  },
+  {
+    "order_id": "A1044",
+    "customer_id": "C103",
+    "product": "Bluetooth Speaker",
+    "amount": 1800,
+    "order_date": "2026-10-01",
+    "delivery_status": "delivered"
+  }
+]

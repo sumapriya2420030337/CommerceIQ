@@ -1,0 +1,88 @@
+{
+  "cases": [
+    {
+      "id": "E01",
+      "question": "Can I return order A1042?",
+      "expected_intent": "return",
+      "expected_order_id": "A1042",
+      "expected_evidence_keywords": ["return"],
+      "expected_approval_status": "pending"
+    },
+    {
+      "id": "E02",
+      "question": "What is the return policy for order A1043?",
+      "expected_intent": "return",
+      "expected_order_id": "A1043",
+      "expected_evidence_keywords": ["return"],
+      "expected_approval_status": "pending"
+    },
+    {
+      "id": "E03",
+      "question": "Is a return possible for order A1042?",
+      "expected_intent": "return",
+      "expected_order_id": "A1042",
+      "expected_evidence_keywords": ["return"],
+      "expected_approval_status": "pending"
+    },
+    {
+      "id": "E04",
+      "question": "I want a refund for order A1042.",
+      "expected_intent": "refund",
+      "expected_order_id": "A1042",
+      "expected_evidence_keywords": ["refund"],
+      "expected_approval_status": "pending"
+    },
+    {
+      "id": "E05",
+      "question": "Check refund eligibility for order A1043.",
+      "expected_intent": "refund",
+      "expected_order_id": "A1043",
+      "expected_evidence_keywords": ["refund"],
+      "expected_approval_status": "pending"
+    },
+    {
+      "id": "E06",
+      "question": "What is the refund status for order A1042?",
+      "expected_intent": "refund",
+      "expected_order_id": "A1042",
+      "expected_evidence_keywords": ["refund"],
+      "expected_approval_status": "pending"
+    },
+    {
+      "id": "E07",
+      "question": "Where is my order A1042?",
+      "expected_intent": "order_status",
+      "expected_order_id": "A1042"
+    },
+    {
+      "id": "E08",
+      "question": "Track order A1043.",
+      "expected_intent": "order_status",
+      "expected_order_id": "A1043"
+    },
+    {
+      "id": "E09",
+      "question": "Show me order details for A1042.",
+      "expected_intent": "order_status",
+      "expected_order_id": "A1042"
+    },
+    {
+      "id": "E10",
+      "question": "Tell me a joke.",
+      "expected_intent": "unknown",
+      "expected_action": "none"
+    },
+    {
+      "id": "E11",
+      "question": "What products do you sell?",
+      "expected_intent": "unknown",
+      "expected_action": "none"
+    },
+    {
+      "id": "E12",
+      "question": "How can I contact customer support?",
+      "expected_intent": "unknown",
+      "expected_action": "none"
+    }
+  ]
+}
